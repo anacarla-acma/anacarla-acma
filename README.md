@@ -32,7 +32,7 @@ Meus projetos conectam matemática aplicada, automação de processos, análise 
 
 ### Projeto experimental em desenvolvimento
 
-[Smart Task Allocation](https://anacarla-acma.github.io/smart-task-allocation/) — pesquisa operacional e previsão de duração para distribuição de demandas. A demonstração pública usa somente dados fictícios e uma heurística; o modelo preditivo e de otimização permanece privado.
+[Smart Task Allocation](https://github.com/anacarla-acma/Smart-Task-Allocation) · [Demo](https://anacarla-acma.github.io/smart-task-allocation/) — pesquisa operacional e previsão de duração para distribuição de demandas. A demonstração pública usa somente dados fictícios e uma heurística; o modelo preditivo e de otimização permanece privado.
 
 ### Outras ferramentas e estudos
 
@@ -99,7 +99,7 @@ My professional experience is in traffic engineering design. My projects explore
 | [Schrödinger](https://github.com/anacarla-acma/schrodinger-crank-nicolson) | Numerical methods, collaborative academic work |
 | [Image geometry](https://github.com/anacarla-acma/transformacoes-geometricas-imagem) | Homography and image processing |
 
-[Smart Task Allocation](https://anacarla-acma.github.io/smart-task-allocation/) — experimental task scheduling and operations research, with a synthetic-data public demonstration and a private research prototype.
+[Smart Task Allocation](https://github.com/anacarla-acma/Smart-Task-Allocation) · [Demo](https://anacarla-acma.github.io/smart-task-allocation/) — experimental task scheduling and operations research, with a synthetic-data public demonstration and a private research prototype.
 
 ### Technical experience
 

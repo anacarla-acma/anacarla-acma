@@ -24,7 +24,7 @@ Graduanda em Engenharia Matemática e licenciada em Matemática pela UFRJ, técn
 ### Outras ferramentas
 
 - [Cálculo de linhas de estímulo](https://github.com/anacarla-acma/calculo-linha-estimulo)
-- [Seleção de objetos CAD — WPS](https://github.com/anacarla-acma/autocad-wps-selection)
+- [Estudo de seleção CAD — WPS (rotina original: CAD Studio / CAD Forum)](https://github.com/anacarla-acma/autocad-wps-selection)
 - [Contagem e categorização de placas — CP](https://github.com/anacarla-acma/autocad-autolisp-conta-placas)
 
 Os repositórios VIA e Sinalização V6 são apresentações de portfólio, sem distribuição do código proprietário.

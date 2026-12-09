@@ -16,8 +16,8 @@ Graduanda em Engenharia Matemática e licenciada em Matemática pela UFRJ, técn
 | --- | --- |
 | [VIA](https://github.com/anacarla-acma/VIA-Portfolio) | Software proprietário para gestão de demandas e fluxos de engenharia |
 | [Sinalização V6](https://github.com/anacarla-acma/AutoLISP-Sinalizacao-Viaria) | Automação CAD de sinalização horizontal e vertical; catálogo de 23 comandos |
-| [Dashboard de produtividade](https://github.com/anacarla-acma/trello) | Tratamento de dados de projetos e indicadores gerenciais |
-| [Percolação 2D](https://github.com/anacarla-acma/simulacao-percolacao-2d) | Simulação estatística e algoritmos de conectividade (em dupla) |
+| [Dashboard de produtividade](https://github.com/anacarla-acma/Trello-Analytics-Dashboard) | Tratamento de dados de projetos e indicadores gerenciais |
+| [Percolação 2D](https://github.com/anacarla-acma/Percolation-2D) | Simulação estatística e algoritmos de conectividade (em dupla) |
 | [Schrödinger — Crank–Nicolson](https://github.com/anacarla-acma/schrodinger-crank-nicolson) | Métodos numéricos e física computacional (em dupla) |
 | [Transformações geométricas](https://github.com/anacarla-acma/transformacoes-geometricas-imagem) | Processamento digital de imagens e geometria computacional |
 
@@ -58,8 +58,8 @@ I am a Mathematical Engineering undergraduate and Mathematics graduate at the Fe
 
 - [VIA](https://github.com/anacarla-acma/VIA-Portfolio): proprietary engineering workflow management software.
 - [Road signage automation](https://github.com/anacarla-acma/AutoLISP-Sinalizacao-Viaria): CAD automation portfolio and applied research.
-- [Productivity dashboard](https://github.com/anacarla-acma/trello): project data processing and reporting.
-- [2D percolation](https://github.com/anacarla-acma/simulacao-percolacao-2d) and [Schrödinger equation](https://github.com/anacarla-acma/schrodinger-crank-nicolson): collaborative academic simulations.
+- [Productivity dashboard](https://github.com/anacarla-acma/Trello-Analytics-Dashboard): project data processing and reporting.
+- [2D percolation](https://github.com/anacarla-acma/Percolation-2D) and [Schrödinger equation](https://github.com/anacarla-acma/schrodinger-crank-nicolson): collaborative academic simulations.
 - [Geometric image transformations](https://github.com/anacarla-acma/transformacoes-geometricas-imagem): image processing and computational geometry.
 
 ### Technical experience

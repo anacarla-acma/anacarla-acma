@@ -31,9 +31,13 @@ Os repositórios VIA e Sinalização V6 são apresentações de portfólio, sem 
 
 ## Tecnologias e áreas de estudo
 
-| Programação e automação | Matemática e dados | Engenharia |
-| --- | --- | --- |
-| Python, AutoLISP, JavaScript, HTML, CSS, Google Apps Script | NumPy, Matplotlib, Excel, métodos numéricos, modelagem matemática | AutoCAD, GstarCAD, projetos viários, quantitativos |
+| Área | Experiência |
+| --- | --- |
+| CAD e engenharia | AutoCAD e GstarCAD no contexto profissional; projetos viários e quantitativos |
+| Planilhas | Excel avançado |
+| Computação científica | Python aplicado a projetos acadêmicos; conhecimentos básicos de NumPy e Matplotlib |
+| Desenvolvimento com apoio de IA | AutoLISP, JavaScript (incluindo Google Apps Script), HTML e CSS, com foco na definição de requisitos, testes e validação das soluções |
+| Matemática aplicada | Modelagem matemática e métodos numéricos |
 
 ## Pesquisa e reconhecimento
 
@@ -57,6 +61,10 @@ I am a Mathematical Engineering undergraduate and Mathematics graduate at the Fe
 - [Productivity dashboard](https://github.com/anacarla-acma/trello): project data processing and reporting.
 - [2D percolation](https://github.com/anacarla-acma/simulacao-percolacao-2d) and [Schrödinger equation](https://github.com/anacarla-acma/schrodinger-crank-nicolson): collaborative academic simulations.
 - [Geometric image transformations](https://github.com/anacarla-acma/transformacoes-geometricas-imagem): image processing and computational geometry.
+
+### Technical experience
+
+Professional CAD experience (AutoCAD and GstarCAD); advanced Excel; practical academic experience with Python and basic knowledge of NumPy and Matplotlib. AutoLISP and web development (JavaScript, HTML, CSS and Google Apps Script) are used with AI assistance, with an emphasis on requirements, testing and validation rather than independent proficiency in every language.
 
 ### Research and awards
 

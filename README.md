@@ -30,6 +30,10 @@ Meus projetos conectam matemática aplicada, automação de processos, análise 
 | [Schrödinger — Crank–Nicolson](https://github.com/anacarla-acma/schrodinger-crank-nicolson) | Métodos numéricos e física computacional — em dupla | [Simulador](https://anacarla-acma.github.io/schrodinger/) |
 | [Transformações geométricas](https://github.com/anacarla-acma/transformacoes-geometricas-imagem) | Homografias, álgebra linear e processamento de imagens | [Laboratório](https://anacarla-acma.github.io/geometria/) |
 
+### Projeto experimental em desenvolvimento
+
+[Smart Task Allocation](https://anacarla-acma.github.io/smart-task-allocation/) — pesquisa operacional e previsão de duração para distribuição de demandas. A demonstração pública usa somente dados fictícios e uma heurística; o modelo preditivo e de otimização permanece privado.
+
 ### Outras ferramentas e estudos
 
 - [Calculadora LRV](https://github.com/anacarla-acma/calculo-linha-estimulo) · [Experimente](https://anacarla-acma.github.io/lrv/).
@@ -68,7 +72,7 @@ Os repositórios VIA, Sinalização V6 e CP apresentam os produtos sem distribui
 
 ## Atividade e portfólio
 
-| 9 projetos documentados | 6 demonstrações web |
+| 10 projetos e estudos documentados | 7 demonstrações web |
 | :---: | :---: |
 | Engenharia, matemática e automação | Acesso direto pelo navegador |
 
@@ -94,6 +98,8 @@ My professional experience is in traffic engineering design. My projects explore
 | [2D Percolation](https://github.com/anacarla-acma/Percolation-2D) | Monte Carlo and graph connectivity, collaborative academic work |
 | [Schrödinger](https://github.com/anacarla-acma/schrodinger-crank-nicolson) | Numerical methods, collaborative academic work |
 | [Image geometry](https://github.com/anacarla-acma/transformacoes-geometricas-imagem) | Homography and image processing |
+
+[Smart Task Allocation](https://anacarla-acma.github.io/smart-task-allocation/) — experimental task scheduling and operations research, with a synthetic-data public demonstration and a private research prototype.
 
 ### Technical experience
 

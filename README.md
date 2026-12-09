@@ -4,7 +4,7 @@
 
 Mathematical Engineering · Automation · Scientific Computing
 
-[Portfólio interativo](https://anacarla-acma.github.io/) · [LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Currículo Lattes](https://lattes.cnpq.br/7651592243091602) · [English](#english)
+[Portfólio interativo](https://anacarla-acma.github.io/) · [Currículo profissional](https://anacarla-acma.github.io/curriculo/) · [LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Currículo Lattes](https://lattes.cnpq.br/7651592243091602) · [English](#english)
 
 ## Sobre mim
 
@@ -76,4 +76,4 @@ Presented research at the 23rd Rio de Transportes Congress (2026); honorable men
 
 **Interests:** applied mathematics, data analytics, artificial intelligence, engineering automation and scientific computing.
 
-[Interactive portfolio](https://anacarla-acma.github.io/) · [LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Lattes CV](https://lattes.cnpq.br/7651592243091602)
+[Interactive portfolio](https://anacarla-acma.github.io/) · [Résumé](https://anacarla-acma.github.io/curriculo/?lang=en) · [LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Lattes CV](https://lattes.cnpq.br/7651592243091602)

@@ -4,7 +4,7 @@
 
 Mathematical Engineering · Automation · Scientific Computing
 
-[LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Currículo Lattes](http://lattes.cnpq.br/7651592243091602) · [English](#english)
+[Portfólio interativo](https://anacarla-acma.github.io/) · [LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Currículo Lattes](https://lattes.cnpq.br/7651592243091602) · [English](#english)
 
 ## Sobre mim
 
@@ -27,7 +27,11 @@ Graduanda em Engenharia Matemática e licenciada em Matemática pela UFRJ, técn
 - [Estudo de seleção CAD — WPS (rotina original: CAD Studio / CAD Forum)](https://github.com/anacarla-acma/autocad-wps-selection)
 - [Contagem e categorização de placas — CP](https://github.com/anacarla-acma/autocad-autolisp-conta-placas)
 
-Os repositórios VIA e Sinalização V6 são apresentações de portfólio, sem distribuição do código proprietário.
+Os repositórios VIA, Sinalização V6 e CP são apresentações de portfólio. As versões atuais não distribuem o código proprietário; o histórico anterior do CP mantém as condições da licença MIT então concedida.
+
+### Experimente no navegador
+
+[Percolação 2D](https://anacarla-acma.github.io/percolacao/) · [Schrödinger](https://anacarla-acma.github.io/schrodinger/) · [Geometria de imagens](https://anacarla-acma.github.io/geometria/) · [Calculadora LRV](https://anacarla-acma.github.io/lrv/) · [Estudo de caso V6](https://anacarla-acma.github.io/sinalizacao/) · [Geometria WPS](https://anacarla-acma.github.io/wps/)
 
 ## Tecnologias e áreas de estudo
 
@@ -72,4 +76,4 @@ Presented research at the 23rd Rio de Transportes Congress (2026); honorable men
 
 **Interests:** applied mathematics, data analytics, artificial intelligence, engineering automation and scientific computing.
 
-[LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Lattes CV](http://lattes.cnpq.br/7651592243091602)
+[Interactive portfolio](https://anacarla-acma.github.io/) · [LinkedIn](https://www.linkedin.com/in/ana-carla-machado-alves-1741b634b/) · [Lattes CV](https://lattes.cnpq.br/7651592243091602)
